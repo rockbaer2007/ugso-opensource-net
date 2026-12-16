@@ -9789,9 +9789,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "c2c07f4d9f4ff6b32d1cb8b6d8afaae73cd49d9bf390fc25c42e785c85d586a2",
-          "words": 15367,
-          "headings": 40,
+          "sha256": "b80b3a91ee98a4e8d3ee17f3cd3232983adfe4948f9101d395c9ac9600d3a182",
+          "words": 15700,
+          "headings": 41,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9853,6 +9853,7 @@
             "0.1.158",
             "0.1.159",
             "0.1.160",
+            "0.1.161",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9916,9 +9917,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "aa4e9f24a60426f9b9e43593110b6cc11d50788b4b512d42bac9f1e60d9456cf",
-          "words": 16183,
-          "headings": 40,
+          "sha256": "80de5075a503a2f84b6d56a9c8be252a2d6aec288ae33da5ae42d91efa273710",
+          "words": 16519,
+          "headings": 41,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9980,6 +9981,7 @@
             "0.1.158",
             "0.1.159",
             "0.1.160",
+            "0.1.161",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10056,9 +10058,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "10a7796ae4652604b7dc918102d0ae0a5790521853f013f3569342e733848b3e",
-          "words": 18294,
-          "headings": 40,
+          "sha256": "4a82fd7d79543176db69cf26e954569230f4e52585ebaab13f98e694ed76b807",
+          "words": 18641,
+          "headings": 41,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10120,6 +10122,7 @@
             "0.1.158",
             "0.1.159",
             "0.1.160",
+            "0.1.161",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10364,9 +10367,9 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "96bcae4753efa121151483127c3371425827ac4f3b2c7fd74ae36d97259cd16c",
-          "words": 6639,
-          "headings": 42,
+          "sha256": "a7055245d7efe209158e1f316b7e02455b423cbac1bf280db66ce175a11ccf58",
+          "words": 6974,
+          "headings": 43,
           "examples": 6,
           "versions": [
             "0.1.122",
@@ -10389,6 +10392,7 @@
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.161",
             "2026.11.3",
             "2026.12.0",
             "2026.12.2"
@@ -10398,9 +10402,9 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "dade9ff389b4543d8cc60ea54d26d5ba8fbc723b2223bed8c608d8e9e48d5a5b",
-          "words": 6714,
-          "headings": 42,
+          "sha256": "de7ced1eb0ceba787ed2c130a59657add0fda0599a8fb62b4cc500687dcde46d",
+          "words": 7052,
+          "headings": 43,
           "examples": 6,
           "versions": [
             "0.1.122",
@@ -10423,6 +10427,7 @@
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.161",
             "2026.11.3",
             "2026.12.0",
             "2026.12.2"
@@ -10450,9 +10455,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "febfb1614e919da171779d1ef42d6b8fcfe8e754e40fcd38c19c9a219866a94d",
-          "words": 7424,
-          "headings": 42,
+          "sha256": "21522e79632083972046a770f0846284c1d901ed5d66c375903920ceabfa86f7",
+          "words": 7773,
+          "headings": 43,
           "examples": 6,
           "versions": [
             "0.1.122",
@@ -10475,6 +10480,7 @@
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.161",
             "2026.11.3",
             "2026.12.0",
             "2026.12.2"
