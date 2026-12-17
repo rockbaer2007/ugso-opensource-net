@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-16",
+  "reviewed_at": "2026-12-17",
   "scope_pages": 524,
   "coverage": {
     "en": 258,
@@ -2114,22 +2114,22 @@
       "source": "projects/logic-studio/user-guide.md",
       "locale": "en",
       "target": "en/projects/logic-studio/user-guide.md",
-      "reviewed_at": "2026-12-01",
-      "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed.",
+      "reviewed_at": "2026-12-17",
+      "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "770a6db7df3700c613f6c889e52997731237e5c15f66be32cdf4b9084b18b0e8",
-      "target_sha256": "6797feb01fc8bad266c4641e97adc032770add6b970ce68f5bbbdf14223ed755",
+      "source_sha256": "8da38020c31b8580c4eb0d10887127274a6615b655934cb7c9dbfea266f8733a",
+      "target_sha256": "8409618e8ccf5dfbd38a536bae7789392300de82d0114f5919e252daeabd970d",
       "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide.md",
       "locale": "fr",
       "target": "fr/projects/logic-studio/user-guide.md",
-      "reviewed_at": "2026-12-01",
-      "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed.",
+      "reviewed_at": "2026-12-17",
+      "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "770a6db7df3700c613f6c889e52997731237e5c15f66be32cdf4b9084b18b0e8",
-      "target_sha256": "5d45799a321f571cdd2af72547f55288e0e451f522792df5a101fa8e78f713fd",
+      "source_sha256": "8da38020c31b8580c4eb0d10887127274a6615b655934cb7c9dbfea266f8733a",
+      "target_sha256": "6a86c861ad46c1b92812b699039e586bb3345a7f85ed16f87d05c3c3ee9d1b2b",
       "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
