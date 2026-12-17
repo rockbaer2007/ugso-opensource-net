@@ -1494,21 +1494,21 @@
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read complete DE/EN/FR guides: 291clipboard and290deletion focusguards,287checkboxversus286zthreshold,300pageimport references,299inlineRuntime,flatgroups/locks,50undo,selection moves,docking12/collector distinctions,6pxdrag,language shellversuswidget and identity-basedvisibility agree. Removed contradictory obsolete globalclipboard claim, scoped language distinction and stale DE group-open statement to implemented visibility guidance. No new runtime test.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e0b457a8f0a2aa59ef15e170419ac698053cf0e2c7fcf807b2bc5528b48a61b8",
-      "target_sha256": "e77420743aea7c15d66eb39932b69e8c0dfbaaf0fbba40bee13af6996755e6f1"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained.",
+      "source_sha256": "36c0bbba9f5b1f1ddc5c4e55efea82d997ec4f9152b94054bd149018731a3bbe",
+      "target_sha256": "920f3f89c23e17785d9fdafac3d9455996d6f143d901f3267007d6e5d76d5adf"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read complete DE/EN/FR guides: 291clipboard and290deletion focusguards,287checkboxversus286zthreshold,300pageimport references,299inlineRuntime,flatgroups/locks,50undo,selection moves,docking12/collector distinctions,6pxdrag,language shellversuswidget and identity-basedvisibility agree. Removed contradictory obsolete globalclipboard claim, scoped language distinction and stale DE group-open statement to implemented visibility guidance. No new runtime test.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e0b457a8f0a2aa59ef15e170419ac698053cf0e2c7fcf807b2bc5528b48a61b8",
-      "target_sha256": "d663245728451749f8090841a5337e05bed6367c329e8c95621e7efd6b3451d1"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained.",
+      "source_sha256": "36c0bbba9f5b1f1ddc5c4e55efea82d997ec4f9152b94054bd149018731a3bbe",
+      "target_sha256": "5cb0524774002b030c6333812f9bcbc0f526c5d67883163ce0c482ea8530b972"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1554,21 +1554,21 @@
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "FullDEENFR overviewread: Studio300pageimport versus299inlineRuntime,297devices/296language, optionalpackagecataloglicenses/private90day uploads/typechecks, userinstallednotautoupdated packages,controlversusreadonly/identityvisibility and standalonefuturegoals agree. Qualify old299checkpoint belowcurrent300intro; FR cataloglinks followlanguage and obsolete snapshotwording corrected. No new runtimeimplementation orhardwareverification claimed.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e7386d2e43f3318eeeb8068787e01ccd82f3aafe3f734d9daca086f46ab751fb",
-      "target_sha256": "a80bc1146e34a0d34bee06338c80a42bf75e2288466e777cd788ccb9e718c86d"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained.",
+      "source_sha256": "330e97081bc0fe96c0b788a45a6e5f66970c3f026bf758e52365be8f23d17879",
+      "target_sha256": "49b7ad33af82234a4101ec40722467fe4e980b77fdc7fa19a581770bc302e3ef"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "FullDEENFR overviewread: Studio300pageimport versus299inlineRuntime,297devices/296language, optionalpackagecataloglicenses/private90day uploads/typechecks, userinstallednotautoupdated packages,controlversusreadonly/identityvisibility and standalonefuturegoals agree. Qualify old299checkpoint belowcurrent300intro; FR cataloglinks followlanguage and obsolete snapshotwording corrected. No new runtimeimplementation orhardwareverification claimed.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e7386d2e43f3318eeeb8068787e01ccd82f3aafe3f734d9daca086f46ab751fb",
-      "target_sha256": "8fd34c6c72ff3e2574e4fe13dfdf6742bfdb400c4d7e9302581fedf0512d325b"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained.",
+      "source_sha256": "330e97081bc0fe96c0b788a45a6e5f66970c3f026bf758e52365be8f23d17879",
+      "target_sha256": "83db9473b41796828334af7608e9b9b80a1566a00d572e017583179635a84449"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
