@@ -2,11 +2,11 @@
   "reviewed_at": "2026-12-20",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
-  "source_pages": 263,
+  "source_pages": 264,
   "summary": {
     "de": {
-      "content-present": 263,
-      "existing_pages": 263,
+      "content-present": 264,
+      "existing_pages": 264,
       "unmatched_pages": 0,
       "review_signals": 0,
       "reviewed_findings": 0,
@@ -15,23 +15,23 @@
       "open_review_signals": 0
     },
     "en": {
-      "content-present": 263,
-      "existing_pages": 263,
+      "content-present": 264,
+      "existing_pages": 264,
       "unmatched_pages": 0,
       "review_signals": 70,
       "reviewed_findings": 74,
       "technically_compared": 192,
-      "content_reviewed": 259,
+      "content_reviewed": 260,
       "open_review_signals": 6
     },
     "fr": {
-      "content-present": 263,
-      "existing_pages": 263,
+      "content-present": 264,
+      "existing_pages": 264,
       "unmatched_pages": 0,
       "review_signals": 29,
       "reviewed_findings": 47,
       "technically_compared": 226,
-      "content_reviewed": 259,
+      "content_reviewed": 260,
       "open_review_signals": 1
     }
   },
@@ -11692,6 +11692,77 @@
             "status": "content-reviewed",
             "reviewed_at": "2026-11-20",
             "assessment": "Read all DE role reference and both translated unique paragraphs, with exact shared index paragraphs excluded only after verbatim comparison to already read text. Numericunits/role table and boolean inversion, virtual versusroles restore, cache subscription prerequisite, previewbasecreation, q128/130 and onehelpercopy all agree. No unsupported conversions or invented runtime guarantees."
+          }
+        }
+      }
+    },
+    {
+      "source": "projects/mqtt-distributor/index.md",
+      "locales": {
+        "de": {
+          "path": "projects/mqtt-distributor/index.md",
+          "status": "content-present",
+          "sha256": "bb2b18498a7d7ae4b01d545a59a385cf5dd8bfe0d9a94d07ac78414f29cd52e5",
+          "words": 664,
+          "headings": 5,
+          "examples": 1,
+          "versions": [
+            "0.1.5",
+            "1.1.2",
+            "10.8.0"
+          ],
+          "unresolved_local_references": []
+        },
+        "en": {
+          "path": "en/projects/mqtt-distributor/index.md",
+          "status": "content-present",
+          "sha256": "1fa1bb8f009a0043949ed5ceb36f4c016c89096acd4d2406d0e19e2126c05bd1",
+          "words": 622,
+          "headings": 5,
+          "examples": 1,
+          "versions": [
+            "0.1.5",
+            "1.1.2",
+            "10.8.0"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          },
+          "semantic_review": {
+            "status": "content-reviewed",
+            "reviewed_at": "2026-12-27",
+            "assessment": "Reviewed the complete Keller 1.1.2 setup, preview/command defaults, MQTT adapter and metadata requirements, state/ack handling, roles and units, object preservation and qualified passive test results against the script, tests and German guide. No private measurements included."
+          }
+        },
+        "fr": {
+          "path": "fr/projects/mqtt-distributor/index.md",
+          "status": "content-present",
+          "sha256": "e362e4a1e8187a0fb313d80b43a4279d715b46a2f6b08415c5bef9b541a27ad5",
+          "words": 688,
+          "headings": 5,
+          "examples": 1,
+          "versions": [
+            "0.1.5",
+            "1.1.2",
+            "10.8.0"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          },
+          "semantic_review": {
+            "status": "content-reviewed",
+            "reviewed_at": "2026-12-27",
+            "assessment": "Reviewed the complete Keller 1.1.2 setup, preview/command defaults, MQTT adapter and metadata requirements, state/ack handling, roles and units, object preservation and qualified passive test results against the script, tests and German guide. No private measurements included."
           }
         }
       }
